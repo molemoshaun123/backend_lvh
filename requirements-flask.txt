@@ -1,0 +1,26 @@
+# Flask Application Requirements
+Flask==2.3.3
+Werkzeug==2.3.7
+
+# CORS support for API calls from frontend
+Flask-CORS==4.0.0
+
+# Environment variables support
+python-dotenv==1.0.0
+
+# HTTP requests (if needed for external APIs)
+requests==2.31.0
+
+# JSON Web Token support (for authentication)
+PyJWT==2.8.0
+
+# Database support (if needed)
+SQLAlchemy==2.0.21
+Flask-SQLAlchemy==3.0.5
+
+# Production WSGI server
+gunicorn==21.2.0
+
+# Development and testing
+pytest==7.4.2
+pytest-flask==1.2.0
